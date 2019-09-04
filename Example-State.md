@@ -6,7 +6,8 @@
         id: 1,
         username: "alex",
         email: "alex@example.com",
-        notes: [1,2,3,4,5]
+        notes: [1,2,3,4,5],
+        starred: [1,3]
       }
     },
     notebooks: {
