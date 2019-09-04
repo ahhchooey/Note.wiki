@@ -1,4 +1,4 @@
-Note(name wip)
+Note(name wip, this will eventually be link to live page)
 ------
 ### Welcome to Note
 
@@ -9,8 +9,8 @@ Note is a note taking and collaborative productivity app designed along the line
 
 #### Navigation
 
-[List of Note's MVPs and Milestones](https://github.com/ahhchooey/Note/wiki/MVPs)
+* [List of Note's MVPs and Milestones](https://github.com/ahhchooey/Note/wiki/MVPs)
 
-[Note's Database Schema](https://github.com/ahhchooey/Note/wiki/Schema)
+* [Note's Database Schema](https://github.com/ahhchooey/Note/wiki/Schema)
 
-[Example Redux State](https://github.com/ahhchooey/Note/wiki/Example-State)
+* [Example Redux State](https://github.com/ahhchooey/Note/wiki/Example-State)
