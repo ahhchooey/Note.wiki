@@ -14,3 +14,7 @@ Note is a note taking and collaborative productivity app designed along the line
 * [Note's Database Schema](https://github.com/ahhchooey/Note/wiki/Schema)
 
 * [Example Redux State](https://github.com/ahhchooey/Note/wiki/Example-State)
+
+* [Backend Routes](https://github.com/ahhchooey/Note/wiki/Backend-Routes)
+
+* [Frontend Routes](https://github.com/ahhchooey/Note/wiki/Frontend-Routes)
