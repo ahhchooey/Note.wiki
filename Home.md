@@ -1,4 +1,4 @@
-Note(name wip, this will eventually be link to live page)
+[Note](https://note-ac.herokuapp.com/#/)
 ------
 ### Welcome to Note
 
