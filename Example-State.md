@@ -72,7 +72,9 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    currentNotebook: 1,
+    currentNote: {...note}
   },
   errors: {
     login: ["Incorrect username/password combination"]
