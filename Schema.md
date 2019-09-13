@@ -15,7 +15,8 @@
 * index on `username`, unique: true
 * index on `email`, unique: true
 * index on `session_token`, unique: true
-* default notebook will be created on default and linked to user upon user create
+* default_notebook will be created on default and linked to user upon user create
+
 
 ------
 ### `notebooks`
@@ -30,6 +31,7 @@
 * `user_id` references `users` table
 * index on `user_id`
 * index on `user_id`/`title`, joint uniqueness
+* default_notebook (linked from users) cannot be deleted
 
 ------
 ### `notes`
