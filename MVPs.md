@@ -1,20 +1,20 @@
 Note is a note taking and collaborative productivity app designed along the lines of Evernote. In it, a user should be able to take notes and organize them in notebooks. These notes should be abled to be tagged for increased organization and searching purposes.
 
-1. Basic User Authentication Pattern - 2 day
+1. Basic User Authentication Pattern - 2 days
     * Users should be able to create an account with a username, email, and password
     * Users should be able to login and see their account and notebooks/notes
     * Users should be able to logout
     * Users need to be logged in to access features such as notes
 
-2. Notebooks - 1 days
+2. Notebooks - 1 day
     * A user should be able to create notebooks
     * A notebook should be able to hold notes
 
-3. Notes - 1 days
+3. Notes - 1 day
     * A user should be able to create, edit, and save notes
     * A user should be able to put notes in particular notebooks
 
-4. Tags - 1 days
+4. Tags - 1 day
     * A user should be able to add tags to a particular note
     * These tags should be descriptive and should help users organize
     * Tags should be able to be applied to multiple notes
@@ -40,10 +40,11 @@ Note is a note taking and collaborative productivity app designed along the line
 6. Hosted On Heroku
 
 7. Production Level Readme
-    * To be structured alongside creation of app
-    * To be finalized on final day .
+    * Description of Note.
+    * Screenshots of the application.
+    * Code snippets of the front and backend.
 
-8. BONUS: Trash - 1 days
+8. BONUS: Trash - 1 day
     * Notes should be able to be put in the trash
     * Notes can be permanently deleted from the trash
     * Notes can be restored from the trash
