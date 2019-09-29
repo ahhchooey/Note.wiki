@@ -1,4 +1,4 @@
-Note is a note taking and collaborative productivity app designed along the lines of Evernote. In it, a user should be able to take notes and organize them in notebooks. These notes should be abled to be tagged for increased organization and searching purposes. If shared, other users should be able to view/edit another user's notes.
+Note is a note taking and collaborative productivity app designed along the lines of Evernote. In it, a user should be able to take notes and organize them in notebooks. These notes should be abled to be tagged for increased organization and searching purposes.
 
 1. Basic User Authentication Pattern - 2 day
     * Users should be able to create an account with a username, email, and password
